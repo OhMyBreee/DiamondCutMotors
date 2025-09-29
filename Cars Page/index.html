@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cars Page</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <button class="nav-logo" onclick="home()"><img src="../Images/Logo-diamondcut.png" alt="Logo"></button>
+        <div class="container" id="nav-menu">
+            <button href="../Cars Page/index.html" class="nav-button montserrat-400" onclick="vehicles()">Vehicles</button>
+            <button href="../About Us Page/index.html" class="nav-button montserrat-400" onclick="discover()">Discover</button>
+            <button href="../Showroom page/index.html" class="nav-button montserrat-400" onclick="showroom()">Showroom</button>
+        </div>
+        <div class="login-container" id="login-menu">
+            <button class="nav-button montserrat-400" onclick="login()">Login</button>
+        </div>
+        <button class="menu-icon" onclick="toggleMenu()"><img src="../Images/menu.png" alt="Menu"></button>
+    </nav>
+    <menu id="menu">
+        <button onclick="toggleMenu()" class="close-menu"><img src="../images/close.png" alt="Close"></button>
+        <button href="../Cars Page/index.html" class="nav-button montserrat-400" onclick="vehicles()">Vehicles</button>
+        <button href="../About Us Page/index.html" class="nav-button montserrat-400" onclick="discover()">Discover</button>
+        <button href="../Showroom page/index.html" class="nav-button montserrat-400" onclick="showroom()">Showroom</button>
+        <button class="nav-button montserrat-400" onclick="login()">Login</button>
+    </menu>
+    <div class = "main-content">
+        <div class = "jumbotron">
+            <img src="../Images/Untitled-2.jpg" alt="">
+            <div class = "flex">
+                <button class = "black-button montserrat-600" onclick = "testdrive()">Test Drive</button>
+                <button class = "white-button montserrat-600" onclick = "">Order Now</button>
+            </div>
+        </div>
+        <div class = "carousel">
+            <div class="slider" >
+                <div class="list">
+                    <div class="item">
+                        <img src="../Images/lambo-logo.png" alt="">
+                    </div>
+                    <div class="item">
+                        <img src="../Images/pngwing.com (10).png" alt="">
+                    </div>
+                    <div class="item">
+                        <img src="../Images/pngwing.com (2).png " alt="">
+                    </div>
+                    <div class="item">
+                        <img src="../Images/pngwing.com (3).png" alt="">
+                    </div>
+                    <div class="item">
+                        <img src="../Images/pngwing.com (8).png " alt="">
+                    </div>
+                    <div class="item">
+                        <img src="../Images/pngwing.com (5).png" alt="">
+                    </div>
+                    <div class="item">
+                        <img src="../Images/pngwing.com (6).png " alt="">
+                    </div>
+                    <div class="item">
+                        <img src="../Images/pngwing.com (9).png " alt="">
+                    </div>
+                </div>
+                <div class="buttons">
+                    <button id="prev"><</button>
+                    <button id="next">></button>
+                </div>
+                <ul class="dots">
+                    <li class="active"></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class = "pre-owned">
+            <div class = "orange-line">
+                <div class = "orange-line-1"></div>
+                <div class = "orange-line-1"></div>
+            </div>
+            <h1 class = "montserrat-700 title">Pre-owned Cars</h1>
+            <h3 class = "subtitle montserrat-600">What are you looking for?</h3>
+            <div class = "filters montserrat-600">
+                <div class="dropdown">
+                    <div class="select">
+                        <span class = "selected">Year</span>
+                        <div class = "caret">
+                            <img src="../Images/arrow_drop_down_24dp_FILL0_wght400_GRAD0_opsz24 (1).png" alt="">
+                        </div>
+                    </div>
+                    <ul class = "menu">
+                        <li>Year</li>
+                        <li>2024</li>
+                        <li>2023</li>
+                        <li>2022</li>
+                        <li>2021</li>
+                        <li>2020</li>
+                        <li>2019</li>
+                        <li>2018</li>
+                        <li>Older</li>
+                    </ul>
+                </div>
+
+                <div class="dropdown">
+                    <div class="select">
+                        <span class = "selected">Model</span>
+                        <div class = "caret">
+                            <img src="../Images/arrow_drop_down_24dp_FILL0_wght400_GRAD0_opsz24 (1).png" alt="">
+                        </div>
+                    </div>
+                    <ul class = "menu">
+                        <li>Model</li>
+                        <li>Ferrari</li>
+                        <li>Lamborghini</li>
+                        <li>Ford</li>
+                        <li>Mclaren</li>
+                        <li>Chevrollet</li>
+                        <li>Mercedes-Benz</li>
+                        <li>Aston-Martin</li>
+                        <li>Nissan</li>
+                        <li>Porsche</li>
+                        <li>Bugatti</li>
+                    </ul>
+                </div>
+
+                <div class="dropdown">
+                    <div class="select">
+                        <span class = "selected">Mileage</span>
+                        <div class = "caret">
+                            <img src="../Images/arrow_drop_down_24dp_FILL0_wght400_GRAD0_opsz24 (1).png" alt="">
+                        </div>
+                    </div>
+                    <ul class = "menu">
+                        <li>Mileage</li>
+                        <li>0 - 5000</li>
+                        <li>5000 - 10000</li>
+                        <li>10000 - 20000</li>
+                        <li>20000 - 30000</li>
+                        <li>30000 - 40000</li>
+                        <li>Others</li>
+                    </ul>
+                </div>
+                <button onclick = "filterMediaElements();" class = "search-button">Search</button>
+            </div>
+            <div class="media-scroller snaps-inline">
+                <div class="media-element" data-year="2024" data-model="Ferrari" data-mileage="0-5000">
+                    <img src="../Images/2024-Ferrari-SF90-XX-Stradale-002-1080.jpg" alt="">
+                    <div class = "description">
+                        <p class="montserrat-600 car-title">Ferrari SF90 XX Stradale</p>
+                        <div class="montserrat-400 car-sub-title">
+                            <p>4.0-liter twin-turbo V8 + 3 electric motors</p>
+                            <p class = "p1">Cutting-Edge Aerodynamics</p>
+                            <p class = "p2">0 to 60 in 2.0 Seconds</p>
+                            <p class = "p3">320 km/h top speed</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="media-element" data-year="2023" data-model="Mercedes-Benz" data-mileage="5000-10000">
+                    <img src="../Images/mercedes-benz-amg-3840x2160-10057.jpg" alt="">
+                    <div class = "description">
+                        <div class="montserrat-600 car-title">Mercedes-Benz GT-63</div>
+                        <div class="montserrat-400 car-sub-title">
+                            <p>4.0-liter twin-turbo V8 + 3 electric motors</p>
+                            <p class = "p1">Cutting-Edge Aerodynamics</p>
+                            <p class = "p2">0 to 60 in 2.0 Seconds</p>
+                            <p class = "p3">320 km/h top speed</p>
+                        </div>
+                    </div>
+                </div><div class="media-element" data-year="2021" data-model="Ferrari" data-mileage="10000-20000">
+                    <img src="../Images/2024-Ferrari-296-Challenge-001-1080.jpg" alt="">
+                    <div class = "description">
+                        <div class="montserrat-600 car-title">Ferrari 296 Challenge</div>
+                        <div class="montserrat-400 car-sub-title">
+                            <p>4.0-liter twin-turbo V8 + 3 electric motors</p>
+                            <p class = "p1">Cutting-Edge Aerodynamics</p>
+                            <p class = "p2">0 to 60 in 2.0 Seconds</p>
+                            <p class = "p3">320 km/h top speed</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="media-element" data-year="2021" data-model="Maserati" data-mileage="20000 - 30000">
+                    <img src="../Images/2023-Maserati-MC20-Notte-Edition-005-1080.jpg" alt="">
+                    <div class = "description">
+                        <div class="montserrat-600 car-title">Maserati MC20 Notte</div>
+                        <div class="montserrat-400 car-sub-title">
+                            <p>4.0-liter twin-turbo V8 + 3 electric motors</p>
+                            <p class = "p1">Cutting-Edge Aerodynamics</p>
+                            <p class = "p2">0 to 60 in 2.0 Seconds</p>
+                            <p class = "p3">320 km/h top speed</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="media-element" data-year="2021" data-model="Maserati" data-mileage="20000 - 30000">
+                    <img src="../Images/1920-x-1080-car-2sinfuk80mtha5vo.jpg" alt="">
+                    <div class = "description">
+                        <div class="montserrat-600 car-title">Bugatti Veyron</div>
+                        <div class="montserrat-400 car-sub-title">
+                            <p>4.0-liter twin-turbo V8 + 3 electric motors</p>
+                            <p class = "p1">Cutting-Edge Aerodynamics</p>
+                            <p class = "p2">0 to 60 in 2.0 Seconds</p>
+                            <p class = "p3">320 km/h top speed</p>
+                        </div>
+                    </div>
+                </div>
+                </div>
+                
+            </div>
+
+            
+
+        </div>
+        <div class="new-car">
+            <h1 class = "montserrat-700 title-1">Our Newest Models</h1>
+            <div class="new-car-1">
+                <img src="../Images/mercedes-benz-amg-3840x2160-10057.jpg" alt="">
+                <div class="description montserrat-400">
+                    <h1 class = "montserrat-700 new-car-title">Mercedes-AMG GT 63</h1>
+                    <p>remarkable blend of supercar performance, luxurious comfort, and advanced technology in a sleek two-door design</p>
+                    <p class="desc-title montserrat-600">Performance</p>
+                    <ul class="desc">
+                        <li>0-60 mph in approximately 3.1 seconds (GT 63 S).</li>
+                        <li>4.0-liter V8 biturbo engine </li>
+                        <li>Up to 630 horsepower</li>
+                    </ul>
+                    <p class="desc-title montserrat-600 item-1">Engine</p>
+                    <ul class="desc item-1">
+                        <li>AMG RIDE CONTROL+ air suspension with adaptive damping.</li>
+                        <li>Active rear-wheel steering for improved agility and stability. </li>
+                    </ul>
+                    <a href="https://www.mercedes-amg.com/en/home/vehicles/gt/coupe.html">more details</a>
+                </div>
+            </div>
+
+            <div class="new-car-2">
+                <img src="../Images/2024-Ferrari-SF90-XX-Stradale-001-1080.jpg" alt="">
+                <div class="description montserrat-400">
+                    <h1 class = "montserrat-700 new-car-title">Mercedes-AMG GT 63</h1>
+                    <p>The first road-legal XX Car highlighting </p>
+                    <p class="desc-title montserrat-600">Performance</p>
+                    <ul class="desc">
+                        <li>4.0-liter twin-turbo V8 engine paired with three electric motors</li>
+                        <li>0-60 mph in 2.3 seconds </li>
+                        <li>Up to 1030 horsepower</li>
+                    </ul>
+                    <p class="desc-title montserrat-600">Engine</p>
+                    <ul class="desc ">
+                        <li>eSSC (electronic Side Slip Control), E4WD, SCM, FDE 2.0, EPS, and ABS EVO electronic controls.</li>
+                    </ul>
+                    <a href="https://www.ferrari.com/en-EN/auto/sf90-xx-stradale">more details</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="our-cars">
+            <p class="montserrat-700">Our Cars</p>
+            <div class="flex">
+                <button class = "card"><img src="../Images/1920-x-1080-car-2sinfuk80mtha5vo.jpg" alt=""></button>
+                <button class = "card"><img src="../Images/mercedes_benz_amg_gt_r-HD.jpg" alt=""></button>
+                <button class = "card"><img src="../Images/mercedes-benz-amg-3840x2160-10057.jpg" alt=""></button>
+                <button class = "card"><img src="../Images/La bestia.jpg" alt=""></button>
+                <button class = "card"><img src="../Images/2024-Ferrari-296-Challenge-001-1080.jpg" alt=""></button>
+                <button class = "card"><img src="../Images/Luxury-garage 4.png" alt=""></button>
+                <button class = "card"><img src="../Images/download.jpg" alt=""></button>
+                <button class = "card"><img src="../Images/4k-mercedes-black-and-white-lines-tnadoppkli5gosq4.jpg" alt=""></button>
+                <button class = "card"><img src="../Images/6a6d3291bba65072d083da3fb560a50a.jpg" alt=""></button>
+                <button class = "card"><img src="../Images/mclaren_750s_5k-3840x2160.jpg" alt=""></button>
+                <button class = "card"><img src="../Images/lamborghini-3840x2160-16493.jpg" alt=""></button>
+                <button class = "card"><img src="../Images/15727cc99cded33dcab907ff3853d709.jpg" alt=""></button>
+            </div>
+        </div>
+        <footer>
+            <div class="footerContainer">
+                <div class="socialIcons">
+                    <a href="https://www.instagram.com/breee.avi/"><img src = "../Images/instagram (2).png"></a>
+                    <a href="https://twitter.com/elonmusk?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"><img src = "../Images/twitter.png"></a>
+                    <a href="https://www.youtube.com/@koenigsegg"><img src = "../Images/youtube (1).png"></a>
+                </div>
+                <div class="footerNav">
+                    <ul><li><a href="../Home Page/index.html">Home</a></li>
+                        <li><a href="../Showroom page/index.html">Showroom</a></li>
+                        <li><a href="../About Us Page/index.html">About Us</a></li>
+                        <li><a href="../Cars Page/index.html">Our Cars</a></li>
+                    </ul>
+                </div>
+                
+            </div>
+            <div class="footerBottom montserrat-600">
+                <p>DiamondCut MotorsCopyright &copy;2024</p>
+            </div>
+        </footer>
+    </div>
+    <script src = "script.js"></script>
+</body>
+</html>

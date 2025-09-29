@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <button class="nav-logo" onclick="home()"><img src="../Images/Logo-diamondcut.png" alt="Logo"></button>
+        <div class="container" id="nav-menu">
+            <button href="../Cars Page/index.html" class="nav-button montserrat-400" onclick="vehicles()">Vehicles</button>
+            <button href="../About Us Page/index.html" class="nav-button montserrat-400" onclick="discover()">Discover</button>
+            <button href="../Showroom page/index.html" class="nav-button montserrat-400" onclick="showroom()">Showroom</button>
+        </div>
+        <div class="login-container" id="login-menu">
+            <button class="nav-button montserrat-400" onclick="login()">Login</button>
+        </div>
+        <button class="menu-icon" onclick="toggleMenu()"><img src="../Images/menu.png" alt="Menu"></button>
+    </nav>
+    <menu id="menu">
+        <button onclick="toggleMenu()" class="close-menu"><img src="../images/close.png" alt="Close"></button>
+        <button href="../Cars Page/index.html" class="nav-button montserrat-400" onclick="vehicles()">Vehicles</button>
+        <button href="../About Us Page/index.html" class="nav-button montserrat-400" onclick="discover()">Discover</button>
+        <button href="../Showroom page/index.html" class="nav-button montserrat-400" onclick="showroom()">Showroom</button>
+        <button class="nav-button montserrat-400" onclick="login()">Login</button>
+    </menu>
+    <div class="main-content">
+        <div class="jumbotron">
+            <img src="../Images/Moon-jumbotron.jpeg" alt="">
+            <div class="jumbotron-text ">
+                <h1 class="montserrat-700">About Us</h1>
+                <h3 class=" montserrat-600">Our Journey</h3>
+            </div>
+        </div>
+        <div class="tagline">
+            <p class="montserrat-600">Excellent Service, Fast Delivery, Guaranteed Vehicle Safety</p>
+        </div>
+        <div class="visimisi">
+            <div class="visi">
+                <img src="../Images/shubham-dhage-5LQ_h5cXB6U-unsplash.jpg" alt="">
+                <div class="text">
+                    <h1 class="montserrat-600">Our vision</h1>
+                    <p class = "montserrat-400">To be the leading global provider of luxurious vehicles, known for unparalleled service, exclusivity, and the finest automotive experience.</p>
+                </div>
+            </div>
+            <div class="misi">
+                <img src="../Images/shubham-dhage-5LQ_h5cXB6U-unsplash.jpg" alt="">
+                <div class="text">
+                    <h1 class = "montserrat-600">Our Mision</h1>
+                    <div>
+                        <p class = "montserrat-400">To offer an exceptional selection of high-end vehicles from the world's most prestigious brands.</p>
+                        <p class = "montserrat-400">To provide cutting-edge customer service and ensure timely delivery with a focus on safety.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="brief-history">
+            <div class="part">
+                <img src="../Images/jorge-zapata-qxpD7WtezIQ-unsplash.jpg" alt="">
+                <p class = "montserrat-400">Founded in 1998, DiamondCut Motors started as a small car reseller with a vision to provide luxury vehicles to discerning customers in Indonesia.</p>
+            </div>
+            <div class="part">
+                <img src="../Images/ian-talmacs-BYAtN0IdNOw-unsplash.jpg" alt="">
+                <p class = "montserrat-400">Over the years, the company has grown exponentially, becoming a trusted name in the luxury car market.</p>
+            </div>
+            <div class="part">
+                <img src="../Images/amanda-marie-xgn822lnt4Q-unsplash.jpg" alt="">
+                <p class = "montserrat-400">With a commitment to quality, customer satisfaction, and a wide range of renowned brands such as Porsche, Mercedes-Benz, and Bugatti, DiamondCut Motors has established a loyal clientele among business owners and successful individuals. </p>
+            </div>
+        </div>
+        <div class="socialmedia">
+            <div class="item-1 socialIcons">
+                <a href="https://www.instagram.com/breee.avi/"><img src = "../Images/instagram (2).png"></a>
+                <button class = "montserrat-600" onclick="gotoinstagram()">Visit our Instagram</button>
+            </div>
+            <div class="item-1 socialIcons">
+                <a href="https://twitter.com/elonmusk?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"><img src = "../Images/twitter.png"></a>
+                <button class = "montserrat-600" onclick="gotox()">Visit our X</button>
+            </div>
+            <div class="item-1 socialIcons">
+                <a href="https://www.youtube.com/@koenigsegg"><img src = "../Images/youtube (1).png"></a>
+                <button class = "montserrat-600" onclick="gotoyoutube()">Visit our Youtube</button>
+            </div>
+        </div>
+        <footer>
+            <div class="footerContainer">
+                <div class="footerNav">
+                    <ul><li><a href="../Home Page/index.html">Home</a></li>
+                        <li><a href="../Showroom page/index.html">Showroom</a></li>
+                        <li><a href="../About Us Page/index.html">About Us</a></li>
+                        <li><a href="../Cars Page/index.html">Our Cars</a></li>
+                    </ul>
+                </div>
+                
+            </div>
+            <div class="footerBottom montserrat-600">
+                <p>DiamondCut MotorsCopyright &copy;2024</p>
+            </div>
+        </footer>
+    </div>
+    <script src = "script.js"></script>
+</body>
+</html>

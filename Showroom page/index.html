@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Showroom Page</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <button class="nav-logo" onclick="home()"><img src="../Images/Logo-diamondcut.png" alt="Logo"></button>
+        <div class="container" id="nav-menu">
+            <button href="../Cars Page/index.html" class="nav-button montserrat-400" onclick="vehicles()">Vehicles</button>
+            <button href="../About Us Page/index.html" class="nav-button montserrat-400" onclick="discover()">Discover</button>
+            <button href="../Showroom page/index.html" class="nav-button montserrat-400" onclick="showroom()">Showroom</button>
+        </div>
+        <div class="login-container" id="login-menu">
+            <button class="nav-button montserrat-400" onclick="login()">Login</button>
+        </div>
+        <button class="menu-icon" onclick="toggleMenu()"><img src="../Images/menu.png" alt="Menu"></button>
+    </nav>
+    <menu id="menu">
+        <button onclick="toggleMenu()" class="close-menu"><img src="../images/close.png" alt="Close"></button>
+        <button href="../Cars Page/index.html" class="nav-button montserrat-400" onclick="vehicles()">Vehicles</button>
+        <button href="../About Us Page/index.html" class="nav-button montserrat-400" onclick="discover()">Discover</button>
+        <button href="../Showroom page/index.html" class="nav-button montserrat-400" onclick="showroom()">Showroom</button>
+        <button class="nav-button montserrat-400" onclick="login()">Login</button>
+    </menu>
+    <div class="main-content">
+        <div class="jumbotron"><img src="../Images/Luxury-showroom.png" alt="" ></div>
+        <div class="gallery-1">
+            <div class="media-scroller snaps-inline">
+                <div class="media-element">
+                    <img src="../Images/Luxury-garage 2.png" alt="">
+                    <div class = "description">
+                        <p class="montserrat-600 car-title">Jakarta, Indonesia</p>
+                    </div>
+                </div>
+                <div class="media-element">
+                    <img src="../Images/Luxury-garage 3.png" alt="">
+                    <div class = "description">
+                        <p class="montserrat-600 car-title">Buenos Aires, Argentina</p>
+                    </div>
+                </div>
+                <div class="media-element">
+                    <img src="../Images/Luxury-garage 4.png" alt="">
+                    <div class = "description">
+                        <p class="montserrat-600 car-title">Abu Dhabi, UAE</p>
+                    </div>
+                </div>
+                <div class="media-element">
+                    <img src="../Images/luxury-private-garage-vielliard-francheteau-architect-1.jpg" alt="">
+                    <div class = "description">
+                        <p class="montserrat-600 car-title">San Fransisco, USA</p>
+                    </div>
+                </div>
+                <div class="media-element">
+                    <img src="../Images/Luxury-showroom.png" alt="">
+                    <div class = "description">
+                        <p class="montserrat-600 car-title">London, United Kingdom</p>
+                    </div>
+                </div>
+                
+            </div>
+                
+            </div>
+        </div>
+        <div class = "carousel">
+            <div class="slider" >
+                <div class="list">
+                    <div class="item">
+                        <img src="../Images/Luxury-garage 2.png" alt="">
+                    </div>
+                    <div class="item">
+                        <img src="../Images/Luxury-garage 3.png" alt="">
+                    </div>
+                    <div class="item">
+                        <img src="../Images/Luxury-garage 4.png " alt="">
+                    </div>
+                    <div class="item">
+                        <img src="../Images/luxury-private-garage-vielliard-francheteau-architect-1.jpg" alt="">
+                    </div>
+                    <div class="item">
+                        <img src="../Images/Luxury-showroom.png " alt="">
+                    </div>
+                </div>
+                <div class="buttons">
+                    <button id="prev"><</button>
+                    <button id="next">></button>
+                </div>
+                <ul class="dots">
+                    <li class="active"></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                    <li></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="gallery-container">
+            <div class="gallery">
+                <div class="img-box"></div>
+                <div class="img-box"></div>
+                <div class="img-box"></div>
+                <div class="img-box"></div>
+                <div class="img-box"></div>
+                <div class="img-box"></div>
+                <div class="img-box"></div>
+                <div class="img-box"></div>
+                <div class="img-box"></div>
+                <div class="img-box"></div>
+            </div>
+        </div>
+
+        <!-- footer -->
+        <footer>
+            <div class="footerContainer">
+                <div class="socialIcons">
+                    <a href="https://www.instagram.com/breee.avi/"><img src = "../Images/instagram (2).png"></a>
+                    <a href="https://twitter.com/elonmusk?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"><img src = "../Images/twitter.png"></a>
+                    <a href="https://www.youtube.com/@koenigsegg"><img src = "../Images/youtube (1).png"></a>
+                </div>
+                <div class="footerNav">
+                    <ul><li><a href="#">Home</a></li>
+                        <li><a href="../Showroom page/index.html">Showroom</a></li>
+                        <li><a href="../About Us Page/index.html">About Us</a></li>
+                        <li><a href="../Cars Page/index.html">Our Cars</a></li>
+                    </ul>
+                </div>
+                
+            </div>
+            <div class="footerBottom montserrat-600">
+                <p>DiamondCut MotorsCopyright &copy;2024</p>
+            </div>
+        </footer>
+    </div>
+    <script src = "script.js"></script>
+</body>
+</html>

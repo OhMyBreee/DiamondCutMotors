@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page </title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <button class="nav-logo" onclick="home()"><img src="../Images/Logo-diamondcut.png" alt="Logo"></button>
+        <div class="container" id="nav-menu">
+            <button href="../Cars Page/index.html" class="nav-button montserrat-400" onclick="vehicles()">Vehicles</button>
+            <button href="../About Us Page/index.html" class="nav-button montserrat-400" onclick="discover()">Discover</button>
+            <button href="../Showroom page/index.html" class="nav-button montserrat-400" onclick="showroom()">Showroom</button>
+        </div>
+        <div class="login-container" id="login-menu">
+            <button class="nav-button montserrat-400" onclick="login()">Login</button>
+        </div>
+        <button class="menu-icon" onclick="toggleMenu()"><img src="../Images/menu.png" alt="Menu"></button>
+    </nav>
+    <menu id="menu">
+        <button onclick="toggleMenu()" class="close-menu"><img src="../images/close.png" alt="Close"></button>
+        <button href="../Cars Page/index.html" class="nav-button montserrat-400" onclick="vehicles()">Vehicles</button>
+        <button href="../About Us Page/index.html" class="nav-button montserrat-400" onclick="discover()">Discover</button>
+        <button href="../Showroom page/index.html" class="nav-button montserrat-400" onclick="showroom()">Showroom</button>
+        <button class="nav-button montserrat-400" onclick="login()">Login</button>
+    </menu>
+    
+
+    <div class = "main-content">
+        <video src="../Images/promo-vid-koening.mp4" class = "promo-vid" autoplay muted alt = "Your browser doesn't support content" ></video>
+        <div class = "tagline">
+            <img src="../Images/Lambo-Custom(4).jpg"  alt="" id = "tagline-img">
+            <section class = "montserrat-600">Excellent Service, Fast Delivery, Guaranteed Vehicle Safety</section>
+        </div>
+        <div class = "featured">
+            <div class = "slider-wraper">
+                <div class = "slider">
+                    <div class = "temp">
+                        <img src="../Images/Featured car 1.jpg" class = "car-card" id = "slide-1" alt="">
+                    </div>
+                    <div class = "temp">
+                        <img src="../Images/Featured car 2.jpg" class = "car-card" id = "slide-2" alt="">
+                    </div>
+                    <div class = "temp">
+                        <img src="../Images/Featured car 3.jpg" class = "car-card" id = "slide-3" alt="">
+                    </div>
+                </div>
+                <div class="slider-nav">
+                    <a href="#slide-1"></a>
+                    <a href="#slide-2"></a>
+                    <a href="#slide-3"></a>
+                </div>
+            </div>
+        </div>
+        <div class = "our-cars">
+            <div class = "montserrat-700 title">Our Cars</div>
+            <div class = "car-selection">
+                <img src="../Images/benz-amg-card.jpg" class = "card" alt="">
+                <!-- <div class = "card-1"> -->
+                    <!-- <img src="../Images/mercedes-benz-logo-removebg-preview (1).png" alt="" > -->
+                    <!-- <p>S-class and AMG Series</p> -->
+                <!-- </div> -->
+                <img src="../Images/bugatti-card.jpg" class = "card" alt="">
+                <!-- <div class = "card-2">
+                    <img src="../Images/Bugatti_logo.svg.png" alt="" >
+                    <p>Chiron and Veyron</p>
+                </div> -->
+                <!-- <div class = "card-1"> -->
+                    <!-- <img src="../Images/mercedes-benz-logo-removebg-preview (1).png" alt="">
+                    <p>S-class and AMG Series</p> -->
+                <!-- </div> -->
+            </div>
+            <div class = "car-selection-2">
+                <img src="../Images/aston-martin-card.jpg" alt="">
+                <img src="../Images/maserati-card.jpg" alt="">
+                <img src="../Images/ferrari-card.jpg" alt="">
+                <img src="../Images/mustang-card.jpg" alt="">
+                <img src="../Images/nissan-gtr-card.jpg" alt="">
+                <img src="../Images/chevrolet-corvette-card.jpg" alt="">
+            </div>
+        </div>
+        <section class = "nearest-showroom skewed ">  
+            <div class = "text">
+                <text class = "montserrat-700 showroom-title">Find Our Nearest Showroom</text>
+                <div class = "location-container">
+                    <div class = "location-item ">
+                        <img src="../Images/location.png" alt="">
+                        <span class = "montserrat-600">Alam Sutera,Tanggerang</span>
+                    </div>
+                    <div class = "location-item ">
+                        <img src="../Images/location.png" alt="">
+                        <span class = "montserrat-600">Menteng, DKI Jakarta</span>
+                    </div>
+                    <div class = "location-item loc-item-3">
+                        <img src="../Images/location.png" alt="">
+                        <span class = "montserrat-600">IKN, Kalimantan Timur</span>
+                    </div>
+                    <div class = "location-item loc-item-3">
+                        <img src="../Images/location.png" alt="">
+                        <span class = "montserrat-600">Marina East, Singapore</span>
+                    </div>
+                    
+                </div>
+            </div> 
+            <div class = "image">
+                    <img src="../Images/luxury-private-garage-vielliard-francheteau-architect-1.jpg" alt="">
+            </div> 
+
+        </section>
+        <footer class ="montserrat-600">
+            <div class="footerContainer">
+                <div class="socialIcons">
+                    <a href="https://www.instagram.com/breee.avi/"><img src = "../Images/instagram (2).png"></a>
+                    <a href="https://twitter.com/elonmusk?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"><img src = "../Images/twitter.png"></a>
+                    <a href="https://www.youtube.com/@koenigsegg"><img src = "../Images/youtube (1).png"></a>
+                </div>
+                <div class="footerNav">
+                    <ul><li><a href="#">Home</a></li>
+                        <li><a href="../Showroom page/index.html">Showroom</a></li>
+                        <li><a href="../About Us Page/index.html">About Us</a></li>
+                        <li><a href="../Cars Page/index.html">Our Cars</a></li>
+                    </ul>
+                </div>
+                
+            </div>
+            <div class="footerBottom montserrat-600">
+                <p>DiamondCut MotorsCopyright &copy;2024</p>
+            </div>
+        </footer>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
